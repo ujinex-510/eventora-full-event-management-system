@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="vig7" cx="55%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#52366F"/>
+      <stop offset="55%" stop-color="#1D356D"/>
+      <stop offset="100%" stop-color="#111C3D"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#vig7)"/>
+  <rect x="180" y="140" width="840" height="395" rx="26" fill="#152754" fill-opacity="0.82" stroke="#86396E" stroke-width="2"/>
+  <circle cx="315" cy="275" r="70" fill="#86396E" fill-opacity="0.85"/>
+  <rect x="430" y="220" width="440" height="26" rx="8" fill="#FFFFFF" fill-opacity="0.88"/>
+  <rect x="430" y="268" width="320" height="16" rx="6" fill="#C23E73"/>
+  <rect x="430" y="306" width="380" height="14" rx="6" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="245" y="405" width="210" height="66" rx="14" fill="#52366F" stroke="#C23E73"/>
+  <rect x="485" y="405" width="210" height="66" rx="14" fill="#52366F" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <rect x="725" y="405" width="210" height="66" rx="14" fill="#C23E73"/>
+</svg>

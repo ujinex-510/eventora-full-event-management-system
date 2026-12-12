@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --brand-navy: #1d356d;
+  --brand-plum: #52366f;
+  --brand-mauve: #86396e;
+  --brand-rose: #c23e73;
+
+  --background: #f7f6fb;
+  --surface: #ffffff;
+  --surface-muted: #f1eef7;
+  --ink-primary: #141d38;
+  --ink-secondary: #585c75;
+  --border-subtle: rgba(82, 54, 111, 0.14);
+
+  --status-success: #15803d;
+  --status-warning: #d97706;
+  --status-error: #dc2626;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--ink-primary);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-plum: var(--brand-plum);
+  --color-brand-mauve: var(--brand-mauve);
+  --color-brand-rose: var(--brand-rose);
+  --font-sans: "Plus Jakarta Sans", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+}
+
+/* Signature Twilight Vignette Surfaces derived from user palette */
+.vignette-canvas {
+  background-color: #16254f;
+  background-image:
+    radial-gradient(ellipse 85% 70% at 50% 42%, rgba(82, 54, 111, 0.72) 0%, rgba(29, 53, 109, 0.92) 56%, #0f1b3a 100%),
+    radial-gradient(circle at 90% 85%, rgba(194, 62, 115, 0.28) 0%, transparent 48%),
+    radial-gradient(circle at 8% 12%, rgba(134, 57, 110, 0.34) 0%, transparent 45%);
+}
+
+.vignette-rail {
+  background-color: #192b5b;
+  background-image:
+    radial-gradient(circle at 18% 15%, rgba(134, 57, 110, 0.45) 0%, transparent 55%),
+    radial-gradient(circle at 85% 92%, rgba(194, 62, 115, 0.32) 0%, transparent 50%),
+    linear-gradient(180deg, #1d356d 0%, #3a2e62 60%, #162348 100%);
+}
+
+.vignette-light-backdrop {
+  background-color: #f7f6fb;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(29, 53, 109, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 100% 100%, rgba(194, 62, 115, 0.06) 0%, transparent 42%),
+    radial-gradient(circle at 100% 0%, rgba(82, 54, 111, 0.04) 0%, transparent 35%);
+}
+
+.vignette-ticket {
+  background-color: #1d356d;
+  background-image:
+    radial-gradient(circle at 85% 20%, rgba(194, 62, 115, 0.42) 0%, transparent 52%),
+    radial-gradient(circle at 15% 85%, rgba(82, 54, 111, 0.85) 0%, transparent 60%),
+    linear-gradient(135deg, #1d356d 0%, #52366f 65%, #86396e 100%);
+}
+
+.hairline-card {
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 1px 2px rgba(29, 53, 109, 0.04), 0 8px 24px -12px rgba(82, 54, 111, 0.09);
+}
+
+.subtle-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <radialGradient id="vig3" cx="65%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#C23E73"/>
+      <stop offset="48%" stop-color="#52366F"/>
+      <stop offset="100%" stop-color="#1D356D"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#vig3)"/>
+  <g fill="#1D356D" fill-opacity="0.78" stroke="#FFFFFF" stroke-opacity="0.18">
+    <rect x="130" y="130" width="940" height="415" rx="24"/>
+  </g>
+  <rect x="170" y="175" width="220" height="16" rx="8" fill="#C23E73"/>
+  <rect x="170" y="218" width="520" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.85"/>
+  <rect x="170" y="252" width="410" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="170" y="286" width="460" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="170" y="348" width="300" height="14" rx="7" fill="#86396E"/>
+  <rect x="170" y="384" width="380" height="14" rx="7" fill="#FFFFFF" fill-opacity="0.65"/>
+  <circle cx="885" cy="340" r="110" fill="#52366F" stroke="#C23E73" stroke-width="4"/>
+  <polygon points="885,260 950,375 820,375" fill="#C23E73" fill-opacity="0.8"/>
+</svg>
