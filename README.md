@@ -1,1 +1,0 @@
-# eventora-full-event-management-system
